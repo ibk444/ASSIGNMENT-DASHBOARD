@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Assignments - Assignment Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .assignment-list {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        .assignment-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            padding: 25px;
+            text-align: center;
+            transition: transform 0 3s ease-in-out;
+        }
+        .assignment-card:hover{
+            transform: scale(1.1);
+        }
+
+        .assignment-card h3 {
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+            color: #1e90ff;
+        }
+
+        .assignment-card p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .assignment-card button {
+            padding: 10px 18px;
+            background-color: #1e90ff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .assignment-card button:hover {
+            background-color: #0d6efd;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Assignment Dashboard</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a style="color: red;" href="assignments.html" class="active">Assignments</a>
+        <a href="grades.html">Grades</a>
+    </nav>
+
+    <main>
+        <h2 style="color: #0d6efd;">Assignments</h2>
+
+        <div class="assignment-list">
+
+            <div class="assignment-card">
+                <h3>MTH 301 Assignment</h3>
+                <p>Due: Aug 30, 2025</p>
+                <button>Submit</button>
+            </div>
+
+            <div class="assignment-card">
+                <h3>CSC 322 Assignment</h3>
+                <p>Due: Aug 30, 2025</p>
+                <button>Submit</button>
+            </div>
+
+            <div class="assignment-card">
+                <h3>GST 309 Assignment</h3>
+                <p>Due: Aug 30, 2025</p>
+                <button>Submit</button>
+            </div>
+
+            <div class="assignment-card">
+                <h3>IFT 345 Assignment</h3>
+                <p>Due: Aug 30, 2025</p>
+                <button>Submit</button>
+            </div>
+
+            <div class="assignment-card">
+                <h3>CSC 342 Assignment</h3>
+                <p>Due: Aug 30, 2025</p>
+                <button>Submit</button>
+            </div>
+
+            <div class="assignment-card">
+                <h3>CYB 307 Assignment</h3>
+                <p>Due: Aug 30, 2025</p>
+                <button>Submit</button>
+            </div>
+
+            <div class="assignment-card">
+                <h3>CMP 311 Assignment</h3>
+                <p>Due: Aug 30, 2025</p>
+                <button>Submit</button>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>

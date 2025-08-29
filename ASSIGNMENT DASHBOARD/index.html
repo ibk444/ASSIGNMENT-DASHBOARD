@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Home - Assignment Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .card.home {
+            padding: 60px 40px;
+        }
+
+        .school-name {
+            font-size: 3.5rem;
+            color: #1e90ff;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 4px;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .school-name::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 4px;
+            background-color: #1e90ff;
+            border-radius: 2px;
+        }
+
+        .motto {
+            font-size: 2rem;
+            font-style: italic;
+            font-weight: 500;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        .school-details {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Assignment Dashboard</h1>
+    </header>
+
+    <nav>
+        <a style="color: red;"href="index.html" class="active">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="grades.html">Grades</a>
+    </nav>
+
+    <main>
+        <div class="card home">
+            <div class="school-name">Upperlink University</div>
+            <div class="motto">"Knowledge, Integrity, Excellence"</div>
+            <div class="school-details">
+                Welcome to Upperlink University – a place where innovation meets excellence. Our institution is dedicated to nurturing talent, promoting critical thinking, and equipping students with the skills they need to lead in a fast-paced, evolving world. With a focus on science, technology, and integrity, we shape the future one student at a time.
+            </div>
+        </div>
+    </main>
+</body>
+</html>
